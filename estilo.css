@@ -180,3 +180,16 @@ img{max-width:100%;height:auto}
 .pie a:hover{color:#fff}
 .pie .ult{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.1);padding-top:18px}
 @media(max-width:700px){.pie .in{grid-template-columns:1fr}}
+
+/* formulario «Pide que te visite» (12/12) */
+.form{display:flex;flex-direction:column;gap:16px}
+.form .fila{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+@media(max-width:600px){.form .fila{grid-template-columns:1fr}}
+.form label{display:flex;flex-direction:column;gap:6px;font-weight:600;font-size:15px}
+.form input[type=text],.form input[type=tel],.form select{font:inherit;font-weight:400;font-size:16px;padding:12px 14px;border:1px solid #cfc3cb;border-radius:10px;background:#fff;color:var(--ink);width:100%}
+.form input:focus,.form select:focus{outline:2px solid var(--p);outline-offset:1px}
+.form .casilla{flex-direction:row;align-items:flex-start;gap:10px;font-weight:400;font-size:14px;color:#3f3843;line-height:1.45}
+.form .casilla input{width:20px;height:20px;margin:1px 0 0;flex-shrink:0;accent-color:var(--p)}
+.form .trampa{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.form .btn{width:100%}
+.cf-turnstile{min-height:65px}
