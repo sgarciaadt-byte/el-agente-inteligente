@@ -2,395 +2,142 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>El Agente Inteligente · Cristina, la recepcionista de tu salón</title>
-<meta name="description" content="Cristina es la recepcionista con inteligencia artificial para peluquerías y centros de estética: da citas por WhatsApp, atiende el teléfono del salón, apunta todo en tu Google Calendar y te avisa de lo importante. Mantenimiento incluido y primer mes gratis.">
-<meta property="og:title" content="Cristina, la recepcionista que nunca se va a casa">
-<meta property="og:description" content="Citas por WhatsApp a cualquier hora, teléfono atendido, citas en tu Google Calendar y recordatorios automáticos. Para peluquerías y centros de estética. Primer mes gratis.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Asistente virtual con IA para peluquerías en Valladolid · El Agente Inteligente</title>
+<meta name="description" content="Cristina atiende el teléfono y el WhatsApp de tu peluquería a cualquier hora, da las citas en tu Google Calendar y las recuerda. Sin programa nuevo. Valladolid y provincia. Primer mes gratis.">
+<link rel="canonical" href="https://elagenteinteligente.com/">
+<meta property="og:title" content="Asistente virtual con IA para peluquerías en Valladolid · El Agente Inteligente">
+<meta property="og:description" content="Cristina atiende el teléfono y el WhatsApp de tu peluquería a cualquier hora, da las citas en tu Google Calendar y las recuerda. Sin programa nuevo. Valladolid y provincia. Primer mes gratis.">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://elagenteinteligente.com/">
 <meta property="og:image" content="https://elagenteinteligente.com/img/og-cristina.png">
+<meta property="og:locale" content="es_ES">
 <meta name="theme-color" content="#6d3363">
-<link rel="icon" href="favicon.ico?v=c" sizes="any">
-<link rel="icon" type="image/png" sizes="512x512" href="img/logo-c-512.png">
-<link rel="apple-touch-icon" sizes="180x180" href="img/logo-c-180.png">
-<link rel="stylesheet" href="fonts/fuentes.css">
-<style>
-:root{--p:#6d3363;--pd:#2a2231;--bg:#faf7f2;--ink:#1f1a22;--mut:#6c6470;--line:#e7e0e4;--acc:#e8c8de;--card:#fff}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-section[id]{scroll-margin-top:84px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
-h1,h2,h3{font-family:Lora,Georgia,serif;font-weight:600;line-height:1.15;margin:0}
-a{color:inherit}
-.in{max-width:1120px;margin:0 auto;padding:0 20px}
-
-/* aviso de mejoras */
-.aviso{background:var(--pd);color:#f3e9f0;font-size:14px;line-height:1.45;text-align:center;padding:10px 20px}
-.aviso b{color:var(--acc);font-weight:600}
-.aviso a{color:#fff;font-weight:600;white-space:nowrap}
-
-/* cabecera */
-header{position:sticky;top:0;z-index:10;background:rgba(250,247,242,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.logo img{width:72px;height:72px;object-fit:contain}
-.nav{display:flex;align-items:center;justify-content:space-between;height:76px;gap:16px}
-.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-size:12px;letter-spacing:.28em;font-weight:600;color:var(--p);white-space:nowrap}
-.nav nav{display:flex;align-items:center;gap:22px}
-.nav nav a{text-decoration:none;font-size:14px;color:var(--mut)}
-.nav nav a:hover{color:var(--ink)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:999px;padding:12px 22px;font-weight:600;font-size:15px;text-decoration:none;border:1px solid transparent;transition:transform .15s,box-shadow .15s}
-.btn:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(109,51,99,.25)}
-.btn-p{background:var(--p);color:#fff}
-.btn-l{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
-.nav .btn{padding:9px 16px;font-size:14px}
-.nav nav a.btn{color:#fff;white-space:nowrap}
-@media(max-width:820px){.nav nav a:not(.btn){display:none}}
-@media(max-width:560px){.logo span{display:none}}
-@media(max-width:420px){.logo{font-size:11px;letter-spacing:.18em}.logo img{width:64px;height:64px}.nav nav a.btn{padding:8px 13px;font-size:13px}}
-@media(max-width:400px){.nav{gap:8px}.logo{font-size:10px;letter-spacing:.08em;gap:8px}.logo img{width:64px;height:64px}.nav nav a.btn{padding:7px 11px;font-size:12px}}
-@media(max-width:340px){.logo img{width:60px;height:60px}}
-
-/* hero */
-.hero{background:var(--p);color:#fbf3f8;position:relative;overflow:hidden}
-.hero:before,.hero:after{content:"";position:absolute;border-radius:50%;border:1px solid rgba(255,255,255,.16);pointer-events:none}
-.hero:before{width:620px;height:620px;right:-160px;top:-240px}
-.hero:after{width:380px;height:380px;right:-40px;top:-120px}
-.hero .in{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center;padding-top:80px;padding-bottom:88px;position:relative;z-index:1}
-.k{font-size:12px;letter-spacing:.28em;text-transform:uppercase;font-weight:600}
-.hero .k{color:#e8d3e2}
-.hero h1{font-size:clamp(38px,6vw,62px);margin:18px 0 18px;line-height:1.06}
-.hero h1 em{color:var(--acc)}
-.hero p{font-size:18px;color:#ead9e5;max-width:540px;margin:0}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin:26px 0 30px}
-.chip{border:1px solid rgba(255,255,255,.5);border-radius:999px;padding:5px 13px;font-size:13px}
-.cta{display:flex;flex-wrap:wrap;gap:12px}
-.hero .btn-p{background:#fff;color:var(--p)}
-@media(max-width:900px){.hero .in{grid-template-columns:1fr;padding-top:56px;padding-bottom:64px}}
-
-.chat{background:#ece5dd;border-radius:22px;padding:0 14px 14px;box-shadow:0 24px 60px rgba(20,0,20,.4);color:#111;max-width:400px;width:100%;justify-self:end}
-@media(max-width:900px){.chat{justify-self:start}}
-.chat .top{background:#075e54;color:#fff;margin:0 -14px 10px;border-radius:22px 22px 0 0;padding:12px 16px;font-size:15px;font-weight:600;display:flex;align-items:center;gap:10px}
-.chat .av{width:32px;height:32px;border-radius:50%;background:#d6c1d0;color:var(--p);display:grid;place-items:center;font-family:Lora,serif;font-weight:600}
-.chat .top small{display:block;font-weight:400;opacity:.8;font-size:12px}
-.b{max-width:84%;padding:7px 10px;border-radius:10px;margin:7px 0;font-size:14px;line-height:1.4;box-shadow:0 1px 1px rgba(0,0,0,.12)}
-.b.i{background:#fff;border-top-left-radius:3px}
-.b.o{background:#dcf8c6;margin-left:auto;border-top-right-radius:3px}
-.b .h{display:block;text-align:right;font-size:11px;color:#7a7a7a;margin-top:2px}
-.ej{font-size:12px;color:#e8d3e2;margin-top:10px;text-align:right}
-
-/* secciones */
-section.sec{padding:88px 0}
-.tag{display:flex;align-items:center;gap:10px;color:var(--p)}
-.tag i{font-style:normal;background:var(--p);color:#fff;border-radius:999px;padding:1px 10px;font-size:12px;font-weight:600;letter-spacing:0}
-.sec h2{font-size:clamp(28px,4vw,40px);margin:12px 0 12px;max-width:760px}
-.lead{color:var(--mut);font-size:18px;max-width:700px;margin:0}
-
-.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px 22px 22px 26px;position:relative}
-.card:before{content:"";position:absolute;left:0;top:18px;bottom:18px;width:3px;background:var(--p);opacity:.75;border-radius:2px}
-.card h3{font-family:Inter,sans-serif;font-weight:600;font-size:17px;margin-bottom:6px}
-.card h3 span{font-family:Lora,serif;color:var(--p);margin-right:6px;font-weight:500}
-.card p{margin:0;color:#57505b;font-size:15px}
-.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:36px}
-.g4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:36px}
-@media(max-width:960px){.g4{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:820px){.g3{grid-template-columns:1fr 1fr}}
-@media(max-width:560px){.g3,.g4{grid-template-columns:1fr}}
-
-.prob h3{font-family:Lora,serif;font-size:21px}
-.quote{margin-top:36px;background:var(--pd);color:#f3e9f0;border-radius:16px;padding:28px 32px;font-family:Lora,serif;font-size:clamp(20px,2.6vw,26px);line-height:1.35}
-.quote span{color:var(--acc)}
-
-.alt{background:#f3eef0}
-.tl .h{font-family:Lora,serif;font-size:26px;color:var(--p);display:block;margin-bottom:4px}
-.tl .noche{background:var(--pd);border-color:var(--pd)}
-.tl .noche p{color:#e7dbe4}.tl .noche .h{color:var(--acc)}.tl .noche:before{background:var(--acc)}
-
-.ben .be{background:var(--pd);color:#efe4ec;border-radius:16px;padding:24px}
-.ben .be b{font-family:Lora,serif;font-size:20px;color:var(--acc);display:block;margin-bottom:8px;line-height:1.2;font-weight:600}
-.ben .be span{color:#d9c9d5;font-size:15px}
-
-.paso .n{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--p);color:#fff;font-family:Lora,serif;font-weight:600;margin-bottom:10px}
-
-.faq{margin-top:32px;display:grid;gap:12px;max-width:860px}
-.faq details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:0 22px}
-.faq summary{cursor:pointer;list-style:none;padding:18px 0;font-weight:600;display:flex;justify-content:space-between;gap:16px}
-.faq summary::-webkit-details-marker{display:none}
-.faq summary:after{content:"+";color:var(--p);font-size:22px;line-height:1}
-.faq details[open] summary:after{content:"–"}
-.faq details p{margin:0 0 18px;color:#57505b}
-
-.planes{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:36px;align-items:stretch}
-@media(max-width:900px){.planes{grid-template-columns:1fr}}
-.plan{background:#fff;border:1px solid var(--line);border-radius:16px;padding:26px;display:flex;flex-direction:column}
-.plan.top{border:2px solid var(--p);box-shadow:0 14px 34px rgba(109,51,99,.14)}
-.plan .eti{align-self:flex-start;background:var(--p);color:#fff;border-radius:999px;padding:2px 12px;font-size:12px;font-weight:600;margin-bottom:10px}
-.plan h3{font-size:24px}
-.plan .pr{font-family:Lora,serif;font-size:40px;color:var(--p);margin:10px 0 2px;line-height:1}
-.plan .pr-d{font-size:22px;margin:12px 0 8px}
-.plan .pr small{font-family:Inter,sans-serif;font-size:14px;color:var(--mut)}
-.plan .sub{color:var(--mut);font-size:14px;margin:0 0 14px}
-.plan ul{margin:0;padding-left:18px;color:#57505b;font-size:15px}
-.plan li{margin-bottom:6px}
-.webs{margin-top:16px;background:#fff;border:1px dashed #cdb8c7;border-radius:14px;padding:18px 22px;color:#57505b;font-size:15px}
-.webs b{color:var(--ink)}
-.gratis{margin-top:16px;background:var(--pd);color:#f3e9f0;border-radius:14px;padding:18px 22px;font-size:16px}
-.gratis b{color:var(--acc)}
-.fin{background:var(--pd);color:#f4ebf1;padding:96px 0}
-.fin .in{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
-@media(max-width:860px){.fin .in{grid-template-columns:1fr}}
-.fin h2{font-size:clamp(34px,5vw,52px);line-height:1.1}
-.fin h2 em{color:var(--acc)}
-.fin p{color:#d9c9d5;font-size:18px;max-width:520px}
-.contacto{background:var(--p);border-radius:20px;padding:32px}
-.contacto .k{color:#e8d3e2}
-.contacto h3{font-size:26px;margin:10px 0 8px}
-.contacto p{color:#ead9e5;font-size:16px;margin:0 0 22px}
-.contacto .btn{background:#fff;color:var(--p);width:100%}
-.contacto .mail{display:block;text-align:center;margin-top:14px;color:#fff;font-size:15px;word-break:break-all}
-
-/* vídeo */
-.vid{padding:72px 0 0}
-.vid .in{display:grid;grid-template-columns:.8fr 1.2fr;gap:44px;align-items:center}
-@media(max-width:900px){.vid .in{grid-template-columns:1fr;gap:24px}.vid{padding-top:56px}}
-.vid h2{font-size:clamp(28px,4vw,40px);margin:12px 0 12px}
-.vid p{color:var(--mut);font-size:18px;margin:0 0 22px}
-.marco{background:var(--pd);border-radius:18px;padding:8px;box-shadow:0 24px 60px rgba(42,34,49,.28)}
-.marco video{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:12px;background:#000}
-.marco video.vert{aspect-ratio:9/16;width:auto;max-width:100%;max-height:80svh;margin:0 auto}
-
-footer{background:#211a26;color:#a99aa6;font-size:14px;padding:28px 0}
-footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
-footer a{color:#d9c9d5}
-</style>
+<link rel="icon" href="/favicon.ico?v=c" sizes="any">
+<link rel="icon" type="image/png" sizes="512x512" href="/img/logo-c-512.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/img/logo-c-180.png">
+<link rel="preload" href="/fonts/lora-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/fonts/fuentes.css">
+<link rel="stylesheet" href="/estilo.css?v=1">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "El Agente Inteligente", "url": "https://elagenteinteligente.com/", "logo": "https://elagenteinteligente.com/img/logo-c-512.png", "image": "https://elagenteinteligente.com/img/og-cristina.png", "email": "elagenteinteligente@gmail.com", "description": "Cristina, asistente virtual con inteligencia artificial para peluquerías y centros de estética: atiende el teléfono y el WhatsApp del salón y gestiona las citas en Google Calendar.", "areaServed": [{"@type": "City", "name": "Valladolid"}, {"@type": "AdministrativeArea", "name": "Provincia de Valladolid"}], "priceRange": "59 € – 179 € al mes"}</script>
 </head>
 <body>
-
-<div class="aviso" role="note"><b>Cristina mejora cada semana.</b> Lo que ves aquí no es la versión definitiva: la última versión te la enseñamos en una <a href="#contacto">demo en tu salón</a>.</div>
-
-<header>
-  <div class="in nav">
-    <a class="logo" href="#inicio"><img src="img/logo-c-transparente.png" alt="Logotipo de El Agente Inteligente"><span>EL AGENTE INTELIGENTE</span></a>
-    <nav>
-      <a href="#video">Vídeo</a>
-      <a href="#que-hace">Qué hace</a>
-      <a href="#un-dia">Un día con Cristina</a>
-      <a href="#planes">Planes</a>
-      <a href="#preguntas">Preguntas</a>
-      <a class="btn btn-p" href="#contacto">Pide una demo</a>
-    </nav>
-  </div>
+<div class="aviso" role="note"><b>Cristina mejora cada semana.</b> Lo que ves aquí no es la versión definitiva: <a href="/pide-una-visita/">la última te la enseño en tu salón</a>.</div>
+<header class="cab">
+<div class="in">
+<a class="logo" href="/"><img src="/img/logo-c-104.png" width="52" height="52" alt="El Agente Inteligente"><span>EL AGENTE INTELIGENTE</span></a>
+<nav class="menu-o" aria-label="Menú principal"><a href="/que-hace-cristina/">Qué hace</a><a href="/para-peluquerias/">¿Te pasa esto?</a><a href="/como-empezamos/">Cómo empezamos</a><a href="/precios/">Precios</a><a href="/preguntas-frecuentes/">Preguntas</a><a class="btn btn-p" href="/pide-una-visita/">Pide que te visite</a></nav>
+<details class="menu-m"><summary aria-label="Abrir el menú"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary>
+<nav class="panel" aria-label="Menú"><a href="/">Inicio</a><a href="/que-hace-cristina/">Qué hace</a><a href="/para-peluquerias/">¿Te pasa esto?</a><a href="/como-empezamos/">Cómo empezamos</a><a href="/precios/">Precios</a><a href="/preguntas-frecuentes/">Preguntas</a><a href="/video/">Vídeo</a><a class="btn btn-p" href="/pide-una-visita/">Pide que te visite</a></nav>
+</details>
+</div>
 </header>
+<main>
+<section class="portada"><div class="in">
+<div>
+<p class="antes">Para peluquerías y centros de estética de Valladolid y provincia</p>
+<h1>Son las 23:40 y una clienta quiere cita en tu salón. ¿Quién le contesta?</h1>
+<p class="ent">Cristina, tu asistente virtual con inteligencia artificial. Atiende el teléfono y el WhatsApp del salón, da y cambia citas en tu Google Calendar y las recuerda. Sin programa nuevo y sin cambiar de número.</p>
+<div class="botones"><a class="btn btn-p" href="#video"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Ver el vídeo · 1 minuto</a><a class="btn btn-b" href="/pide-una-visita/">Pide que te visite</a></div>
+<ul class="garant"><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Primer mes gratis</li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Sin permanencia</li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Montaje en tu salón, en persona</li></ul>
+</div>
+<div class="escena">
+<div class="movil" role="img" aria-label="Ejemplo: una clienta pide cita por WhatsApp a las 23:41 y Cristina se la da">
+<div class="pantalla">
+<div class="wa"><span class="av">C</span><span><b>Peluquería Laura</b><small>en línea</small></span></div>
+<div class="conv">
+<span class="sis">Hoy, 23:41</span>
+<div class="bt">Hola! Tenéis hueco el sábado para corte y color? 🙈</div>
+<div class="bc">¡Hola! Soy Cristina, la asistente virtual con inteligencia artificial de Peluquería Laura. El sábado tengo a las 10:00 con Ana o a las 12:30 con Marta.</div>
+<div class="bt">A las 10 con Ana 👌</div>
+<div class="bc">¡Hecho! Sábado a las 10:00, corte y color con Ana. El viernes te lo recuerdo ✨</div>
+</div>
+</div>
+</div>
+<div class="cal" aria-hidden="true"><div class="c1">Google Calendar de Ana</div><div class="c2"><b>10:00 · Corte y color</b>Laura</div></div>
+</div>
+</div></section>
 
-<main id="inicio">
-<!-- HERO -->
-<section class="hero">
-  <div class="in">
-    <div>
-      <div class="k">Para peluquerías y centros de estética</div>
-      <h1>Te presento a <em>Cristina</em>, la recepcionista que nunca se va a casa.</h1>
-      <p>Da citas por WhatsApp a cualquier hora, las cambia y las cancela, atiende el teléfono de tu salón y te avisa de lo importante. Mientras tú sigues con las tijeras en la mano.</p>
-      <div class="chips"><span class="chip">WhatsApp 24 horas</span><span class="chip">Teléfono atendido</span><span class="chip">Reservas en tu Google Calendar</span><span class="chip">Recordatorios y avisos</span><span class="chip">Mantenimiento incluido</span><span class="chip">Primer mes gratis</span></div>
-      <div class="cta"><a class="btn btn-p" href="#contacto">Quiero verla en directo</a><a class="btn btn-l" href="#planes">Ver planes</a></div>
-    </div>
-    <div>
-      <div class="chat" role="img" aria-label="Conversación de WhatsApp de ejemplo entre una clienta y Cristina">
-        <div class="top"><span class="av">S</span><span>Tu salón<small>en línea</small></span></div>
-        <div class="b i">Hola! Tenéis hueco el sábado para corte y color? 🙈<span class="h">23:41</span></div>
-        <div class="b o">¡Hola Laura! El sábado tengo a las 10:00 con Ana o a las 12:30 con Marta. ¿Te va bien alguna?<span class="h">23:41</span></div>
-        <div class="b i">A las 10 con Ana 👌<span class="h">23:42</span></div>
-        <div class="b o">¡Hecho! Sábado a las 10:00, corte y color con Ana. El día antes te mando un recordatorio. ¡Hasta el sábado! ✨<span class="h">23:42</span></div>
-      </div>
-      <div class="ej">Conversación de ejemplo</div>
-    </div>
-  </div>
+<section class="sec osc vid" id="video"><div class="in">
+<div class="txt">
+<h2 class="t2">Mírala trabajar en un minuto</h2>
+<p class="ent">Una clienta llama con el salón lleno, pulsa 1 y reserva por WhatsApp. La cita aparece en tu calendario y el día antes le llega el recordatorio.</p>
+</div>
+<div class="marco"><video id="vid-cristina" controls playsinline preload="metadata" poster="/video/portada.jpg?v=3" data-poster-v="/video/portada-vertical.jpg?v=3" data-src-v="/video/demo-cristina-vertical.mp4?v=3" aria-label="Vídeo de un minuto: Cristina atendiendo una llamada y dando una cita por WhatsApp">
+<source src="/video/demo-cristina.mp4?v=3" type="video/mp4">
+Tu navegador no puede reproducir el vídeo. <a href="/video/demo-cristina.mp4?v=3">Descárgalo aquí</a>.
+</video>
+<script>(function(){var v=document.getElementById("vid-cristina");if(!v||!window.matchMedia||!matchMedia("(max-width:760px) and (orientation:portrait)").matches)return;v.poster=v.getAttribute("data-poster-v");v.querySelector("source").src=v.getAttribute("data-src-v");v.className+=" vert";v.load();})();</script></div>
+</div></section>
+
+<section class="sec"><div class="in">
+<h2 class="t2">¿Te pasa esto? El teléfono suena justo cuando tienes las manos llenas de tinte.</h2>
+<div class="g3"><div class="tarj"><div class="cifra">17:15</div><h3>Llamadas que nadie coge</h3><p>Mientras cortas, lavas o cobras, el teléfono suena. La clienta cuelga y prueba en otro salón.</p></div><div class="tarj"><div class="cifra">23:40</div><h3>WhatsApps de noche</h3><p>La gente pide cita desde el sofá, con el salón cerrado. Al día siguiente, a contestarlos todos antes de abrir.</p></div><div class="tarj"><div class="cifra">1 h</div><h3>Huecos vacíos</h3><p>Una clienta se olvida y nadie le había recordado la cita. Una hora perdida que se podía haber llenado.</p></div></div>
+<a class="mas" href="/para-peluquerias/">Ver cómo lo resuelve Cristina →</a>
+</div></section>
+
+<section class="sec" style="padding-top:20px"><div class="in">
+<h2 class="t2">Qué hace Cristina por tu salón</h2>
+<p class="ent">Tú sigues con tu teléfono, tu WhatsApp y tu calendario de siempre. Ella trabaja por detrás.</p>
+<div class="ben"><div><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5"/></svg></div><h3>Contesta el WhatsApp</h3><p>Desde el número del salón, a cualquier hora, con botones fáciles de tocar.</p></div><div><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></div><h3>Atiende el teléfono</h3><p>1, pedir cita por WhatsApp. 2, hablar con el salón. Tu número de siempre: solo se desvía.</p></div><div><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></div><h3>Solo da huecos reales</h3><p>Mira la agenda de cada profesional, los servicios y las duraciones. Nunca dos citas a la vez.</p></div><div><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></div><h3>Todo en tu Google Calendar</h3><p>Cada cita aparece al momento en el calendario de quien la hace, con su color.</p></div><div><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15z"/><path d="M10 20.5a2 2 0 0 0 4 0"/></svg></div><h3>Recordatorios con botones</h3><p>El día antes: «Sí, allí estaré» o «Necesito cambiarla». Menos olvidos.</p></div><div><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9.5h8M8 12.5h5"/></svg></div><h3>Te avisa de lo importante</h3><p>La agenda de mañana cada tarde, avisos al momento y un informe cada mes.</p></div></div>
+<a class="mas" href="/que-hace-cristina/">Todo lo que hace, paso a paso →</a>
+</div></section>
+
+<section class="sec rosa"><div class="in">
+<h2 class="t2">Cómo empezamos: dos visitas y un mes gratis</h2>
+<div class="g3">
+<div class="tarj"><div class="etq">Primera visita</div><h3>Te la enseño en tu salón</h3><p>La ves funcionar en directo, en cinco minutos. Si te encaja, me cuentas servicios, precios, equipo y horarios.</p></div>
+<div class="tarj"><div class="etq">Entre visitas</div><h3>La preparo para ti</h3><p>Con el nombre de tu salón, tus servicios y tus reglas. Paso a su agenda las citas que ya tienes.</p></div>
+<div class="tarj"><div class="etq">Segunda visita</div><h3>La ponemos en marcha</h3><p>Conectamos teléfono y WhatsApp, lo probamos juntos y te enseño a usarla. Desde ahí, un mes gratis.</p></div>
+</div>
+<a class="mas" href="/como-empezamos/">Cómo es cada visita →</a>
+</div></section>
+
+<section class="sec quien"><div class="in">
+<div class="inicial" aria-hidden="true">S</div>
+<div class="txt">
+<h2 class="t2">Quién está detrás</h2>
+<p>Soy Sergi y vivo en Valladolid. Monto a Cristina en persona en tu salón, me encargo de todo el mantenimiento y, si quieres cambiar un precio o unas vacaciones, me lo dices a mí. Sin centralitas ni programas que aprender.</p>
+</div>
+</div></section>
+
+<section class="sec" style="padding-top:20px"><div class="in">
+<h2 class="t2">Preguntas</h2>
+<div class="faq"><details><summary>¿Tengo que cambiar de número?</summary><p>No. Sigues con tu teléfono fijo y tu WhatsApp de siempre. Las llamadas se desvían a Cristina y el WhatsApp del salón pasa a contestarlo ella.</p></details><details><summary>¿Y si la clienta prefiere hablar con una persona?</summary><p>Al llamar, pulsa 2 y suena el móvil del salón. Si no podéis cogerlo, Cristina le dice que vuelva a llamar más tarde y tú ves la llamada perdida. Por WhatsApp también puede pedir hablar con alguien del salón y Cristina os avisa.</p></details><details><summary>¿Las clientas saben que hablan con una inteligencia artificial?</summary><p>Sí. Cristina se presenta siempre como la asistente virtual con inteligencia artificial del salón, como pide la ley. A las clientas no les importa: lo que quieren es su cita, rápido y por escrito.</p></details><details><summary>¿Por qué el teléfono manda la cita a WhatsApp?</summary><p>Porque por WhatsApp la cita queda por escrito, con el día, la hora y el servicio, y la clienta la puede cambiar sola cuando quiera. Es más claro para ella, más fiable para ti y más barato. Quien prefiera hablar, pulsa 2.</p></details><details><summary>¿Y si doy yo una cita en el salón?</summary><p>La apuntas en la página del equipo, desde el móvil o el ordenador, y Cristina ya cuenta con ella para no dar ese hueco.</p></details></div>
+<a class="mas" href="/preguntas-frecuentes/">Todas las preguntas →</a>
+</div></section>
+
+<section class="sec osc fin" id="visita">
+<div class="in">
+<div>
+<h2>Pide que te visite</h2>
+<p>Te enseño a Cristina funcionando en tu salón, sin compromiso. Son cinco minutos y sabrás si es para ti.</p>
+<ol><li>Me escribes con el nombre de tu salón y cuándo te va bien.</li><li>Te contesto en menos de 24 horas laborables para quedar.</li><li>Voy a tu salón y te la enseño. Tú decides.</li></ol>
+</div>
+<div class="caja-c">
+<h3>¿Quedamos?</h3>
+<p>Escríbeme y vamos a verla en directo. Si te encaja, el primer mes es gratis.</p>
+<a class="btn btn-c" href="/pide-una-visita/">Pide que te visite</a>
+<a class="mail" href="mailto:elagenteinteligente@gmail.com">elagenteinteligente@gmail.com</a>
+</div>
+</div>
 </section>
 
-<!-- VÍDEO -->
-<section class="vid" id="video">
-  <div class="in">
-    <div>
-      <div class="tag k">Vídeo · 1 minuto</div>
-      <h2>Mira a Cristina trabajando</h2>
-      <p>Una clienta llama o escribe por WhatsApp y Cristina le da cita en tu calendario, y luego le manda el recordatorio. Sin que nadie del salón tenga que soltar lo que está haciendo.</p>
-      <a class="btn btn-p" href="#contacto">Quiero verla en mi salón</a>
-    </div>
-    <div class="marco">
-      <video id="vid-cristina" controls playsinline preload="metadata" poster="video/portada.jpg?v=3" data-poster-v="video/portada-vertical.jpg?v=3" data-src-v="video/demo-cristina-vertical.mp4?v=3" aria-label="Vídeo de un minuto: Cristina atendiendo una llamada y dando una cita por WhatsApp">
-        <source src="video/demo-cristina.mp4?v=3" type="video/mp4">
-        Tu navegador no puede reproducir el vídeo. <a href="video/demo-cristina.mp4?v=3">Descárgalo aquí</a>.
-      </video>
-      <script>(function(){var v=document.getElementById("vid-cristina");if(!v||!window.matchMedia||!matchMedia("(max-width:760px) and (orientation:portrait)").matches)return;v.poster=v.getAttribute("data-poster-v");v.querySelector("source").src=v.getAttribute("data-src-v");v.className+=" vert";v.load();})();</script>
-    </div>
-  </div>
-</section>
 
-<!-- PROBLEMA -->
-<section class="sec">
-  <div class="in">
-    <div class="tag k"><i>01</i>¿Te suena?</div>
-    <h2>El teléfono suena justo cuando tienes las manos llenas de tinte</h2>
-    <p class="lead">En un salón, las llamadas llegan en el peor momento. Y cada llamada que no se coge puede ser una clienta que reserva en otro sitio.</p>
-    <div class="g3 prob">
-      <div class="card"><h3>Llamadas perdidas</h3><p>Mientras cortas, lavas o cobras, nadie puede atender el teléfono. La clienta cuelga y prueba en otro salón.</p></div>
-      <div class="card"><h3>WhatsApps de noche</h3><p>La gente pide cita al salir del trabajo o desde el sofá, con el salón cerrado. Al día siguiente, a contestarlos todos.</p></div>
-      <div class="card"><h3>Huecos vacíos</h3><p>Clientas que se olvidan de la cita y nadie les ha avisado. Una hora perdida que se podía haber llenado.</p></div>
-    </div>
-    <div class="quote">«Tú te ocupas de tus clientas en el salón.<br><span>Cristina, de las que todavía no han llegado.</span>»</div>
-  </div>
-</section>
-
-<!-- UN DÍA -->
-<section class="sec alt" id="un-dia">
-  <div class="in">
-    <div class="tag k"><i>02</i>Un día con Cristina</div>
-    <h2>Un día cualquiera en tu salón, con Cristina en el mostrador</h2>
-    <p class="lead">Así se nota desde el primer día. Tú no tienes que hacer nada distinto.</p>
-    <div class="g4 tl">
-      <div class="card"><span class="h">09:15</span><p>Una clienta llama para <b>cambiar su cita</b>. Pulsa 1 y le llega un WhatsApp del salón: en dos toques la cita queda cambiada en tu calendario.</p></div>
-      <div class="card"><span class="h">11:30</span><p>Alguien pregunta por WhatsApp <b>cuánto cuesta una keratina</b>. Cristina le pregunta el largo del pelo, le da el precio y le ofrece hueco.</p></div>
-      <div class="card"><span class="h">13:00</span><p>Una clienta manda <b>fotos</b> del color que quiere. Te llegan al móvil con su nombre y su cita.</p></div>
-      <div class="card"><span class="h">14:30</span><p>A la hora de comer, con el salón cerrado, <b>el teléfono sigue atendido</b>: quien llama recibe un WhatsApp para pedir cita.</p></div>
-      <div class="card"><span class="h">17:45</span><p>Una clienta quiere <b>hablar contigo</b>. Pulsa 2 y suena el móvil del salón. Si no podéis cogerlo, Cristina le dice que vuelva a llamar más tarde, y tú ves la llamada perdida.</p></div>
-      <div class="card"><span class="h">19:00</span><p>Las clientas de mañana reciben su <b>recordatorio</b> con dos botones: «Sí, allí estaré» o «Necesito cambiarla».</p></div>
-      <div class="card"><span class="h">20:00</span><p>Te llega al móvil <b>la agenda de mañana</b>: quién viene, a qué hora y con quién.</p></div>
-      <div class="card noche"><span class="h">23:40</span><p>Con el salón cerrado, alguien pide cita por WhatsApp. <b>Cristina se la da.</b> Tú, durmiendo.</p></div>
-    </div>
-  </div>
-</section>
-
-<!-- QUÉ HACE -->
-<section class="sec" id="que-hace">
-  <div class="in">
-    <div class="tag k"><i>03</i>Qué hace</div>
-    <h2>Todo lo que haría una buena recepcionista</h2>
-    <p class="lead">Sin aprender nada nuevo: tú sigues con tu teléfono, tu WhatsApp y tu calendario de siempre.</p>
-    <div class="g3">
-      <div class="card"><h3><span>01</span>Contesta el WhatsApp</h3><p>Desde el número del salón, a cualquier hora. Con opciones fáciles de tocar, y entiende cómo escribe la gente de verdad.</p></div>
-      <div class="card"><h3><span>02</span>Coge el teléfono</h3><p>Saluda con el nombre de tu salón y da dos opciones: 1, pedir cita por WhatsApp; 2, hablar con el salón. Tu número de siempre: solo se desvía.</p></div>
-      <div class="card"><h3><span>03</span>Conoce tu salón</h3><p>Servicios, precios, duraciones, quién hace qué, horarios, festivos y vacaciones. Pregunta lo necesario antes de dar precio.</p></div>
-      <div class="card"><h3><span>04</span>Solo da huecos reales</h3><p>Mira la agenda de cada profesional y nunca da dos citas a la vez. Si no hay hueco, propone las horas más cercanas.</p></div>
-      <div class="card"><h3><span>05</span>Recuerda a tus clientas</h3><p>Si ya ha escrito antes, la saluda por su nombre y no vuelve a preguntar lo que ya sabe.</p></div>
-      <div class="card"><h3><span>06</span>Tu Google Calendar</h3><p>Cada cita aparece al momento en el calendario de la profesional, con su color. Y se mueve sola si la clienta la cambia.</p></div>
-      <div class="card"><h3><span>07</span>Recordatorios con botones</h3><p>El día antes, cada clienta confirma o pide cambiarla con un toque. Menos olvidos y huecos que se pueden volver a llenar.</p></div>
-      <div class="card"><h3><span>08</span>Fotos antes de la cita</h3><p>En los servicios que tú elijas, pide fotos de cómo lleva el pelo y cómo lo quiere. Llegas sabiendo qué espera.</p></div>
-      <div class="card"><h3><span>09</span>Llamadas para hablar contigo</h3><p>Si alguien quiere hablar contigo, pulsa 2 y suena el móvil del salón. Si no podéis cogerlo, verás la llamada perdida.</p></div>
-      <div class="card"><h3><span>10</span>Tu agenda, la tarde antes</h3><p>Cada tarde te llegan al móvil las citas del día siguiente.</p></div>
-      <div class="card"><h3><span>11</span>Una página para el equipo</h3><p>Para apuntar las citas que dais en persona y bloquear horas (comida, cursos, médico). Protegida con PIN.</p></div>
-      <div class="card"><h3><span>12</span>Un informe cada mes</h3><p>Mensajes y llamadas atendidos, citas reservadas, cambios, cancelaciones y tiempo ahorrado.</p></div>
-    </div>
-  </div>
-</section>
-
-<!-- GANA + CÓMO EMPEZAMOS -->
-<section class="sec alt" id="como-empezamos">
-  <div class="in">
-    <div class="tag k"><i>04</i>Lo que gana tu salón</div>
-    <h2>Más citas, menos interrupciones. Y nada técnico para ti</h2>
-    <div class="g4 ben">
-      <div class="be"><b>No se escapa ninguna clienta</b><span>Cada mensaje y cada llamada atendidos, también a la hora de comer, de noche y en festivos. Y la cita, por escrito: sin malentendidos.</span></div>
-      <div class="be"><b>Trabajas sin cortes</b><span>Ya no hay que soltar el secador para coger el teléfono.</span></div>
-      <div class="be"><b>Menos huecos vacíos</b><span>Los recordatorios reducen los olvidos y las cancelaciones llegan a tiempo.</span></div>
-      <div class="be"><b>Mantenimiento incluido</b><span>Puesta en marcha, cambios y vigilancia corren de nuestra cuenta. Tú solo nos dices qué quieres.</span></div>
-    </div>
-    <h3 style="font-size:28px;margin-top:64px">Cómo empezamos</h3>
-    <div class="g3" style="margin-top:20px">
-      <div class="card paso"><div class="n">1</div><h3>Nos cuentas cómo trabajas</h3><p>Servicios, precios, equipo y horarios, con un cuestionario sencillo.</p></div>
-      <div class="card paso"><div class="n">2</div><h3>Preparamos a Cristina</h3><p>Con el nombre de tu salón, tus servicios y tus reglas. Pasamos a su agenda las citas que ya tienes.</p></div>
-      <div class="card paso"><div class="n">3</div><h3>La ponemos en marcha</h3><p>En un día de cierre conectamos tu WhatsApp y tu teléfono y lo probamos contigo. Y tienes un mes entero gratis para ver si te encaja.</p></div>
-    </div>
-  </div>
-</section>
-
-<!-- PLANES -->
-<section class="sec" id="planes">
-  <div class="in">
-    <div class="tag k"><i>05</i>Planes</div>
-    <h2>Tres planes, con el mantenimiento incluido</h2>
-    <p class="lead">Sin coste de alta y sin permanencia. Todos incluyen 400 citas al mes, de sobra para la mayoría de salones. Te contamos el precio de cada plan en la demo, según cómo trabaja tu salón.</p>
-    <div class="planes">
-      <div class="plan">
-        <h3>Básico</h3>
-        <div class="pr pr-d">Precio en la demo</div>
-        <p class="sub">Para empezar a ordenar la agenda.</p>
-        <ul>
-          <li>Recordatorios por WhatsApp con botones</li>
-          <li>Página del equipo para apuntar citas y bloqueos</li>
-          <li>Tu agenda en Google Calendar</li>
-          <li>Agenda de mañana e informe mensual</li>
-          <li>Mantenimiento incluido</li>
-        </ul>
-      </div>
-      <div class="plan top">
-        <span class="eti">Recomendado</span>
-        <h3>WhatsApp</h3>
-        <div class="pr pr-d">Precio en la demo</div>
-        <p class="sub">Cristina da las citas por ti.</p>
-        <ul>
-          <li>Todo lo del Básico</li>
-          <li>Citas por WhatsApp a cualquier hora: reservar, cambiar y cancelar</li>
-          <li>Teléfono atendido: 1, pedir cita por WhatsApp; 2, hablar con el salón (suena el móvil del salón)</li>
-          <li>Fotos antes de la cita y avisos al momento</li>
-          <li>Mantenimiento incluido</li>
-        </ul>
-      </div>
-      <div class="plan">
-        <h3>WhatsApp web</h3>
-        <div class="pr pr-d">Precio en la demo</div>
-        <p class="sub">Cristina y tu web, trabajando juntas. La web básica va incluida.</p>
-        <ul>
-          <li>Todo lo del plan WhatsApp</li>
-          <li>Tu web básica incluida</li>
-          <li>Mantenimiento de tu web: alojamiento, dominio, copias y cambios</li>
-          <li>Ampliable a reserva online en tu web, con los mismos huecos que WhatsApp</li>
-          <li>Mantenimiento de todo incluido</li>
-        </ul>
-      </div>
-    </div>
-    <div class="webs"><b>La web básica va incluida en el plan WhatsApp web.</b> Si quieres una más completa (hasta 6 apartados) o con reserva online, pagas solo la diferencia. Y para cualquier plan, si lo quieres: <b>fichaje del equipo con PIN</b>, como extra.</div>
-    <div class="gratis"><b>El primer mes es gratis.</b> Si no te convence, avísanos antes de que acabe y no pagas nada. Si te encaja, no tienes que hacer nada: sigues mes a mes con el pago domiciliado. En los planes WhatsApp y WhatsApp web también puedes pagar el año de una vez, y sale más barato. Sin permanencia; solo en el WhatsApp web, si lo dejas antes de 12 meses, pagas la parte de la web que falte.</div>
-  </div>
-</section>
-
-<!-- FAQ -->
-<section class="sec alt" id="preguntas">
-  <div class="in">
-    <div class="tag k"><i>06</i>Preguntas</div>
-    <h2>Lo que nos suelen preguntar</h2>
-    <div class="faq">
-      <details><summary>¿Tengo que cambiar de número?</summary><p>No. Sigues con tu teléfono fijo y tu WhatsApp de siempre. Las llamadas se desvían a Cristina y el WhatsApp del salón pasa a contestarlo ella.</p></details>
-      <details><summary>¿Y si la clienta prefiere hablar con una persona?</summary><p>Al llamar, pulsa 2 y suena el móvil del salón. Si no podéis cogerlo, Cristina le dice que vuelva a llamar más tarde, y tú ves la llamada perdida para devolverla. Por WhatsApp, también puede pedir hablar con alguien del salón y Cristina os avisa.</p></details>
-      <details><summary>¿Por qué el teléfono manda la cita a WhatsApp?</summary><p>Porque por WhatsApp la cita queda por escrito, con el día, la hora y el servicio, y la clienta la puede cambiar sola cuando quiera. Es más claro para ella, más fiable para ti y más barato, y eso se nota en el precio. Quien prefiera hablar, pulsa 2.</p></details>
-      <details><summary>¿Cuánto cuesta y hay permanencia?</summary><p>Depende del plan y de tu salón: te lo contamos en la demo, sin compromiso. Siempre con el mantenimiento incluido y sin coste de alta. El primer mes es gratis y no hay permanencia: si no te convence, avísanos antes de que acabe el mes de prueba y no pagas nada. En el WhatsApp web, si lo dejas antes de 12 meses, pagas la parte de la web que falte.</p></details>
-      <details><summary>¿Y si doy yo una cita en el salón?</summary><p>La apuntas en la página del equipo, desde el móvil o el ordenador, y Cristina ya cuenta con ella para no dar ese hueco.</p></details>
-      <details><summary>¿Necesito saber de informática?</summary><p>No. La puesta en marcha, los cambios y el mantenimiento los hacemos nosotros. Tú solo nos dices qué quieres cambiar: un precio, un horario, unas vacaciones.</p></details>
-      <details><summary>¿Qué pasa con los datos de mis clientas?</summary><p>Se guardan en un servidor en Europa, con conexión cifrada, y solo se usan para gestionar las citas. Las llamadas no se graban, y Cristina nunca pide tarjetas ni datos de pago. Más detalles en la <a href="privacidad.html">política de privacidad</a>.</p></details>
-      <details><summary>¿Y si un día quiero apagarla?</summary><p>Se apaga en un minuto, para el teléfono, el WhatsApp o los dos. Mientras está apagada, las llamadas pasan al móvil del salón, y si quieres que el teléfono vuelva a sonar directamente en el salón, basta con quitar el desvío.</p></details>
-    </div>
-  </div>
-</section>
-
-<!-- CONTACTO -->
-<section class="fin" id="contacto">
-  <div class="in">
-    <div>
-      <h2>Cristina atiende.<br><em>Tú te dedicas a tus clientas.</em></h2>
-      <p>La mejor forma de entenderlo es verla funcionar. Escríbenos y te la enseñamos en directo en tu salón: en cinco minutos sabrás si es para ti. Y si te encaja, el primer mes es gratis.</p>
-    </div>
-    <div class="contacto">
-      <div class="k">Pide una demo</div>
-      <h3>¿Te la enseñamos?</h3>
-      <p>Cuéntanos el nombre de tu salón y cuándo te va bien, y te respondemos para quedar.</p>
-      <a class="btn" href="mailto:elagenteinteligente@gmail.com?subject=Quiero%20ver%20a%20Cristina&amp;body=Hola%2C%20me%20gustar%C3%ADa%20ver%20una%20demo%20de%20Cristina.%0A%0ANombre%20del%20sal%C3%B3n%3A%20%0APoblaci%C3%B3n%3A%20%0ACu%C3%A1ndo%20me%20va%20bien%3A%20">Escríbenos</a>
-      <a class="mail" href="mailto:elagenteinteligente@gmail.com">elagenteinteligente@gmail.com</a>
-    </div>
-  </div>
-</section>
+<section class="sec-s"><div class="in">
+<h2 style="font-size:28px">Precios</h2>
+<div class="precios"><div><b>Básico</b><div class="pr">59 € <small>al mes</small></div><p>Para ordenar la agenda.</p></div><div><b>WhatsApp</b><div class="pr">129 € <small>al mes</small></div><p>Cristina da las citas por ti.</p></div><div><b>WhatsApp y web</b><div class="pr">179 € <small>al mes</small></div><p>Cristina y la web de tu salón, juntas.</p></div></div>
+<p class="peq">Precios sin IVA. Sin coste de alta, sin permanencia y con el primer mes gratis. Todos los planes incluyen 400 citas al mes; los planes con teléfono, además, 150 minutos al mes de llamadas pasadas al móvil del salón (la tecla 2). Si te pasas: 20 € por cada 100 citas más y 15 € por cada 50 minutos más.</p>
+<a class="mas" href="/precios/">Ver los planes en detalle →</a>
+</div></section>
 </main>
-
-<footer>
-  <div class="in">
-    <span>© 2026 El Agente Inteligente · Recepcionista virtual para salones</span>
-    <span><a href="aviso-legal.html">Aviso legal</a> · <a href="privacidad.html">Política de privacidad</a> · <a href="cookies.html">Política de cookies</a></span>
-  </div>
+<footer class="pie">
+<div class="in">
+<div><b>El Agente Inteligente</b>Cristina, la asistente virtual con inteligencia artificial para peluquerías y centros de estética. Valladolid y provincia.</div>
+<div><b>La web</b><a href="/que-hace-cristina/">Qué hace</a><a href="/para-peluquerias/">¿Te pasa esto?</a><a href="/como-empezamos/">Cómo empezamos</a><a href="/precios/">Precios</a><a href="/preguntas-frecuentes/">Preguntas</a><a href="/video/">Vídeo de un minuto</a><a href="/pide-una-visita/">Pide que te visite</a></div>
+<div><b>Contacto y legal</b><a href="mailto:elagenteinteligente@gmail.com">elagenteinteligente@gmail.com</a><a href="/aviso-legal.html">Aviso legal</a><a href="/privacidad.html">Política de privacidad</a><a href="/cookies.html">Política de cookies</a></div>
+<div class="ult">© 2026 El Agente Inteligente</div>
+</div>
 </footer>
 </body>
 </html>
