@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Cristina en 36 segundos · El Agente Inteligente</title>
-<meta name="description" content="Vídeo de 36 segundos: Cristina, la recepcionista con inteligencia artificial para peluquerías, da una cita por WhatsApp y la apunta en el calendario del salón.">
-<meta property="og:title" content="Cristina en 36 segundos">
-<meta property="og:description" content="Mira cómo Cristina atiende el WhatsApp de una peluquería y da la cita en su calendario.">
+<title>Cristina en un minuto · El Agente Inteligente</title>
+<meta name="description" content="Vídeo de un minuto: Cristina, la asistente virtual con inteligencia artificial para peluquerías, contesta el teléfono y el WhatsApp, da citas en el calendario del salón y envía los recordatorios.">
+<meta property="og:title" content="Cristina en un minuto">
+<meta property="og:description" content="Mira cómo Cristina atiende el teléfono y el WhatsApp de una peluquería y da la cita en su calendario.">
 <meta property="og:type" content="video.other">
-<meta property="og:image" content="https://elagenteinteligente.com/video/portada.jpg">
+<meta property="og:image" content="https://elagenteinteligente.com/video/portada.jpg?v=3">
 <meta name="theme-color" content="#6d3363">
 <link rel="stylesheet" href="../fonts/fuentes.css">
 <style>
@@ -26,6 +26,7 @@ header{border-bottom:1px solid rgba(255,255,255,.1)}
 main{flex:1;padding:22px 0 48px}
 .marco{background:#000;border-radius:16px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.45)}
 video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#000}
+video.vert{aspect-ratio:9/16;width:auto;max-width:100%;max-height:84svh;margin:0 auto}
 .k{font-size:12px;letter-spacing:.28em;text-transform:uppercase;font-weight:600;color:var(--acc);margin-top:28px}
 h1{font-size:clamp(28px,6vw,44px);margin:10px 0 12px}
 h1 em{color:var(--acc)}
@@ -50,10 +51,11 @@ footer a{color:#d9c9d5}
 <main>
   <div class="in">
     <div class="marco">
-      <video controls playsinline preload="metadata" poster="portada.jpg" aria-label="Vídeo de 36 segundos: Cristina dando una cita por WhatsApp">
-        <source src="demo-cristina.mp4?v=2" type="video/mp4">
-        Tu navegador no puede reproducir el vídeo. <a href="demo-cristina.mp4?v=2">Descárgalo aquí</a>.
+      <video id="vid-cristina" controls playsinline preload="metadata" poster="portada.jpg?v=3" data-poster-v="portada-vertical.jpg?v=3" data-src-v="demo-cristina-vertical.mp4?v=3" aria-label="Vídeo de un minuto: Cristina atendiendo una llamada y dando una cita por WhatsApp">
+        <source src="demo-cristina.mp4?v=3" type="video/mp4">
+        Tu navegador no puede reproducir el vídeo. <a href="demo-cristina.mp4?v=3">Descárgalo aquí</a>.
       </video>
+      <script>(function(){var v=document.getElementById("vid-cristina");if(!v||!window.matchMedia||!matchMedia("(max-width:760px) and (orientation:portrait)").matches)return;v.poster=v.getAttribute("data-poster-v");v.querySelector("source").src=v.getAttribute("data-src-v");v.className+=" vert";v.load();})();</script>
     </div>
     <div class="k">Recepcionista virtual para salones</div>
     <h1>Te presento a <em>Cristina</em>, la recepcionista que nunca se va a casa.</h1>

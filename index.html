@@ -155,6 +155,7 @@ section.sec{padding:88px 0}
 .vid p{color:var(--mut);font-size:18px;margin:0 0 22px}
 .marco{background:var(--pd);border-radius:18px;padding:8px;box-shadow:0 24px 60px rgba(42,34,49,.28)}
 .marco video{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:12px;background:#000}
+.marco video.vert{aspect-ratio:9/16;width:auto;max-width:100%;max-height:80svh;margin:0 auto}
 
 footer{background:#211a26;color:#a99aa6;font-size:14px;padding:28px 0}
 footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
@@ -207,16 +208,17 @@ footer a{color:#d9c9d5}
 <section class="vid" id="video">
   <div class="in">
     <div>
-      <div class="tag k">Vídeo · 36 segundos</div>
+      <div class="tag k">Vídeo · 1 minuto</div>
       <h2>Mira a Cristina trabajando</h2>
-      <p>Una clienta pide cita por WhatsApp y Cristina se la da en tu calendario. Sin que nadie del salón tenga que soltar lo que está haciendo.</p>
+      <p>Una clienta llama o escribe por WhatsApp y Cristina le da cita en tu calendario, y luego le manda el recordatorio. Sin que nadie del salón tenga que soltar lo que está haciendo.</p>
       <a class="btn btn-p" href="#contacto">Quiero verla en mi salón</a>
     </div>
     <div class="marco">
-      <video controls playsinline preload="metadata" poster="video/portada.jpg" aria-label="Vídeo de 36 segundos: Cristina dando una cita por WhatsApp">
-        <source src="video/demo-cristina.mp4?v=2" type="video/mp4">
-        Tu navegador no puede reproducir el vídeo. <a href="video/demo-cristina.mp4?v=2">Descárgalo aquí</a>.
+      <video id="vid-cristina" controls playsinline preload="metadata" poster="video/portada.jpg?v=3" data-poster-v="video/portada-vertical.jpg?v=3" data-src-v="video/demo-cristina-vertical.mp4?v=3" aria-label="Vídeo de un minuto: Cristina atendiendo una llamada y dando una cita por WhatsApp">
+        <source src="video/demo-cristina.mp4?v=3" type="video/mp4">
+        Tu navegador no puede reproducir el vídeo. <a href="video/demo-cristina.mp4?v=3">Descárgalo aquí</a>.
       </video>
+      <script>(function(){var v=document.getElementById("vid-cristina");if(!v||!window.matchMedia||!matchMedia("(max-width:760px) and (orientation:portrait)").matches)return;v.poster=v.getAttribute("data-poster-v");v.querySelector("source").src=v.getAttribute("data-src-v");v.className+=" vert";v.load();})();</script>
     </div>
   </div>
 </section>
